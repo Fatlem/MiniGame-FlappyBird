@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="icon" type="image/x-icon" href="images/Bird.png">
+    <title>Flappy Bird - Mini Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🐦 Flappy Bird</h1>
+        
+        <div class="game-info">
+            <div class="score">Skor: <span id="score">0</span></div>
+            <div class="high-score">Skor Tertinggi: <span id="highScore">0</span></div>
+        </div>
+
+        <canvas id="gameCanvas" width="400" height="600"></canvas>
+        
+        <div class="messages-container">
+            <div class="game-over" id="gameOver">
+                Game Over! 💀
+            </div>
+            
+            <div class="game-message" id="gameMessage">
+                <span class="desktop-message">Tekan SPASI atau Klik untuk terbang! 🚀</span>
+                <span class="mobile-message">Tap layar untuk terbang! 👆</span>
+            </div>
+        </div>
+
+        <button class="btn" id="startBtn" onclick="startGame()">Mulai Game</button>
+
+        <div class="instructions">
+            <strong>Cara Bermain:</strong><br>
+            <span class="desktop-message">Tekan SPASI atau Klik untuk membuat burung terbang 🐦</span>
+            <span class="mobile-message">Tap layar untuk membuat burung terbang 🐦</span><br>
+            Hindari pipa hijau dan jangan jatuh! 🚧<br>
+            Lewati pipa untuk mendapat poin! ⭐
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+   
